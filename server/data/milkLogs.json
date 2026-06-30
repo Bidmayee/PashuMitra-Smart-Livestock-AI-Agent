@@ -1,0 +1,9 @@
+[
+  { "day": "Mon", "yield": 145 },
+  { "day": "Tue", "yield": 152 },
+  { "day": "Wed", "yield": 149 },
+  { "day": "Thu", "yield": 162 },
+  { "day": "Fri", "yield": 158 },
+  { "day": "Sat", "yield": 165 },
+  { "day": "Sun", "yield": 171 }
+]

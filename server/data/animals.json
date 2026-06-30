@@ -1,0 +1,183 @@
+[
+  {
+    "id": "PM-101",
+    "name": "Ganga",
+    "animalType": "Cow",
+    "breed": "Gir",
+    "gender": "Female",
+    "age": 4.5,
+    "weight": 420,
+    "color": "Reddish Brown",
+    "ownerName": "Ram Singh",
+    "farmName": "Mitra Dairy",
+    "tagNumber": "PM-101",
+    "dateOfBirth": "2021-12-15",
+    "vaccinationHistory": [
+      "Foot-and-Mouth Disease (FMD)"
+    ],
+    "dewormingHistory": [
+      "Albendazole Dose"
+    ],
+    "medicalHistory": [
+      "California Mastitis Test: Negative"
+    ],
+    "milkProduction": 14.5,
+    "pregnancyStatus": "No",
+    "notes": "Excellent milk yield, calm temperament.",
+    "healthStatus": "Healthy",
+    "lactationCycle": 2,
+    "lastVetVisit": "2026-06-12",
+    "nextVaccinationDate": "2026-07-15",
+    "nextDewormingDate": "2026-07-06"
+  },
+  {
+    "id": "PM-102",
+    "name": "Laxmi",
+    "animalType": "Cow",
+    "breed": "Holstein Friesian",
+    "gender": "Female",
+    "age": 5,
+    "weight": 580,
+    "color": "Black and White",
+    "ownerName": "Ram Singh",
+    "farmName": "Mitra Dairy",
+    "tagNumber": "PM-102",
+    "dateOfBirth": "2021-06-22",
+    "vaccinationHistory": [
+      "Brucellosis Vaccine",
+      "FMD Vaccine"
+    ],
+    "dewormingHistory": [
+      "Fenbendazole Dose"
+    ],
+    "medicalHistory": [
+      "Recovered from milk fever in 2025"
+    ],
+    "milkProduction": 24,
+    "pregnancyStatus": "Yes (3 months)",
+    "notes": "High yield, requires close monitoring.",
+    "healthStatus": "Monitoring",
+    "lactationCycle": 3,
+    "lastVetVisit": "2026-06-22",
+    "nextVaccinationDate": "2026-08-20",
+    "nextDewormingDate": "2026-09-12"
+  },
+  {
+    "id": "PM-103",
+    "name": "Gauri",
+    "animalType": "Cow",
+    "breed": "Sahiwal",
+    "gender": "Female",
+    "age": 3.2,
+    "weight": 390,
+    "color": "Brownish Red",
+    "ownerName": "Ram Singh",
+    "farmName": "Mitra Dairy",
+    "tagNumber": "PM-103",
+    "dateOfBirth": "2023-04-05",
+    "vaccinationHistory": [
+      "FMD Vaccine"
+    ],
+    "dewormingHistory": [
+      "Ivermectin Dose"
+    ],
+    "medicalHistory": [
+      "Healthy first calving in early 2026"
+    ],
+    "milkProduction": 11.2,
+    "pregnancyStatus": "No",
+    "notes": "First calving, adapting well.",
+    "healthStatus": "Healthy",
+    "lactationCycle": 1,
+    "lastVetVisit": "2026-06-05",
+    "nextVaccinationDate": "2026-07-01",
+    "nextDewormingDate": "2026-06-20"
+  },
+  {
+    "id": "PM-201",
+    "name": "Kali",
+    "animalType": "Buffalo",
+    "breed": "Murrah",
+    "gender": "Female",
+    "age": 6,
+    "weight": 650,
+    "color": "Jet Black",
+    "ownerName": "Ram Singh",
+    "farmName": "Mitra Dairy",
+    "tagNumber": "PM-201",
+    "dateOfBirth": "2020-05-30",
+    "vaccinationHistory": [
+      "Hemorrhagic Septicemia Vaccine"
+    ],
+    "dewormingHistory": [
+      "Albendazole Dose"
+    ],
+    "medicalHistory": [
+      "High fat milk producer"
+    ],
+    "milkProduction": 16.8,
+    "pregnancyStatus": "No",
+    "notes": "Sturdy buffalo, high fat content.",
+    "healthStatus": "Healthy",
+    "lactationCycle": 4,
+    "lastVetVisit": "2026-05-30",
+    "nextVaccinationDate": "2026-09-30",
+    "nextDewormingDate": "2026-08-15"
+  },
+  {
+    "id": "PM-202",
+    "name": "Shyamu",
+    "animalType": "Buffalo",
+    "breed": "Surti",
+    "gender": "Female",
+    "age": 4,
+    "weight": 590,
+    "color": "Grayish Black",
+    "ownerName": "Ram Singh",
+    "farmName": "Mitra Dairy",
+    "tagNumber": "PM-202",
+    "dateOfBirth": "2022-06-18",
+    "vaccinationHistory": [
+      "FMD Vaccine"
+    ],
+    "dewormingHistory": [
+      "Fenbendazole Dose"
+    ],
+    "medicalHistory": [
+      "Under minor foot rot treatment"
+    ],
+    "milkProduction": 12.5,
+    "pregnancyStatus": "No",
+    "notes": "Recovering from hoof injury.",
+    "healthStatus": "Under Treatment",
+    "lactationCycle": 2,
+    "lastVetVisit": "2026-06-18",
+    "nextVaccinationDate": "2026-06-10",
+    "nextDewormingDate": "2026-07-18"
+  },
+  {
+    "id": "PM-130",
+    "tagNumber": "PM-130",
+    "name": "Pushpa",
+    "animalType": "Buffalo",
+    "breed": "Sahiwal",
+    "age": 3,
+    "weight": 400,
+    "milkProduction": 10,
+    "healthStatus": "Healthy",
+    "lactationCycle": 2,
+    "lastVetVisit": "2026-06-27",
+    "nextVaccinationDate": "2026-07-21",
+    "nextDewormingDate": "2026-08-12",
+    "gender": "Female",
+    "color": "Brown",
+    "ownerName": "Farmer",
+    "farmName": "PashuMitra Farm",
+    "dateOfBirth": "2026-06-27",
+    "vaccinationHistory": [],
+    "dewormingHistory": [],
+    "medicalHistory": [],
+    "pregnancyStatus": "No",
+    "notes": ""
+  }
+]
