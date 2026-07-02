@@ -1,32 +1,100 @@
-# React + TypeScript + Vite
+# 🐄 PashuMitra – Smart Livestock AI Agent
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+PashuMitra is an AI-powered livestock management platform designed to help farmers monitor animal health, receive intelligent veterinary guidance, and make informed decisions using AI.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend:** https://your-vercel-link.vercel.app
+- **Backend:** https://your-render-link.onrender.com
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🤖 AI-powered Veterinary Assistant using Google Gemini
+- 🐄 Animal Profile Management
+- 📊 Health Dashboard and Reports
+- 🌦️ Real-time Weather Integration
+- 🥗 Nutrition & Feeding Recommendations
+- 📱 Responsive and User-Friendly Interface
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Frontend
+- React
+- TypeScript
+- Vite
+- Axios
+- CSS
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### Backend
+- Node.js
+- Express.js
+- TypeScript
+
+### AI & APIs
+- Google Gemini API
+- Open-Meteo Weather API
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+## 📂 Project Structure
+
+```text
+PashuMitra/
+├── client/     # React Frontend
+├── server/     # Express Backend
+└── README.md
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## ⚙️ Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/Bidmayee/PashuMitra-Smart-Livestock-AI-Agent.git
+
+# Frontend
+cd client
+npm install
+npm run dev
+
+# Backend
+cd ../server
+npm install
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+### Backend
+
+```env
+GEMINI_API_KEY=your_api_key
+PORT=5000
+CORS_ORIGIN=your_frontend_url
+```
+
+### Frontend
+
+```env
+VITE_API_URL=your_backend_url
+```
+
+## 📸 Screenshots
+
+Add screenshots of:
+- Home Page
+- AI Assistant
+- Dashboard
+- Animal Profile
+- Health Report
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**Bidmayee Jena**
+
+GitHub: https://github.com/Bidmayee
